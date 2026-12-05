@@ -15,6 +15,15 @@ Each note says what works, what was measured, what is **not** verified, and wher
 | [voice-assistant](docs/voice-assistant.md) | Wake word, speech-to-text, LLM, TTS and Home Assistant actions with a safety whitelist |
 | [monitoring](docs/monitoring.md) | Beszel + Uptime Kuma + a LAN-only honeypot on a small fleet |
 | [tiny-programs-experiments](docs/tiny-programs-experiments.md) | Small evolved programs ("nanites"): compression, signing, specialists, including negative results |
+| [home-agent-and-delegation](docs/home-agent-and-delegation.md) | A home agent that delegates to cheap models and checks the proof |
+| [virtual-city](docs/virtual-city.md) | A virtual Atlantis-style city as the human-AI interface and registry |
+| [replicators-vision-and-safety](docs/replicators-vision-and-safety.md) | Friendly 'replicators': mechanisms, brakes, thermal and load rules |
+| [nanite-experiments](docs/nanite-experiments.md) | CPU/GPU nanite tests, compression, memory, voting: results and failures |
+| [ideas-about-mind-2500-years](docs/ideas-about-mind-2500-years.md) | History of theories of mind (Antiquity to 2026) and what they suggest for engineering; AI-compiled, unverified |
+| [ensemble-architecture-and-tests](docs/ensemble-architecture-and-tests.md) | Ensemble-of-specialists architecture, tests with abandon criteria, first simulations |
+| [method-and-guardrails](docs/method-and-guardrails.md) | The five states of a claim, system guard-rails, old-hardware methods |
+| [agent-failure-modes](docs/agent-failure-modes.md) | How agents fooled us (fake 30/30, 0.16 tok/s) and router pitfalls |
+| [knowledge-base-hygiene](docs/knowledge-base-hygiene.md) | Keeping a 10k-note AI-written Obsidian vault usable |
 | [pascal-gpu-notes](docs/pascal-gpu-notes.md) | llama.cpp on an old 24 GB Pascal card, and an open-source Rust NVIDIA driver on GTX 1070 |
 
 License: CC BY 4.0 (notes). Reuse freely, credit appreciated.
