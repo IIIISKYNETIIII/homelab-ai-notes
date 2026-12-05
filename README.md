@@ -4,6 +4,8 @@ Field notes from a small self-hosted lab: a handful of old PCs, a few GPUs, Home
 
 *Français : ce dépôt rassemble des notes de terrain d'un petit labo maison (vieux PC, quelques cartes graphiques, Home Assistant, un agent vocal). Tout est anonymisé. On cherche des contributeurs et des retours, ouvrez une issue.*
 
+**Start with [what-failed-save-your-time](docs/what-failed-save-your-time.md)**: everything we tried that did not work, APIs included, so you do not repeat it.
+
 Each note says what works, what was measured, what is **not** verified, and where help is wanted. Nothing here is a finished product.
 
 | Note | One line |
